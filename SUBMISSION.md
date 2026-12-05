@@ -11,7 +11,13 @@
 
 ## 1. Problem Statement
 
-When a company puts an AI voice agent on the phones, it stops being able to watch every conversation. That agent might accidentally read out a customer's password, promise a refund it has no authority to give, or say something that creates a legal liability — and nobody finds out until the damage is done. At 100,000 calls a day, there's no realistic way for a compliance team to listen through all of them manually. What's needed is a system that sits behind every call, checks it against the rules, flags the problems, and gives the team something they can actually defend in an audit.
+Financial institutions are increasingly deploying autonomous AI voice agents to handle customer calls at scale — loan inquiries, account support, collections, onboarding. These agents are fast, available 24/7, and far cheaper than human agents. But they come with a serious oversight problem: once an AI is handling thousands of calls a day, nobody is actually listening to what it says.
+
+That gap creates real risk. A voice agent might read out an account number or PIN to the wrong person. It might promise a refund, approve a credit line, or commit to a waiver that no human ever authorized. It might give a customer incorrect information about their loan terms, exposing the company to regulatory action. In each of these cases, the harm is done the moment the words leave the agent's "mouth" — and the company only finds out later, if at all.
+
+The compliance challenge is a volume problem. At 100,000 calls per day, a team of analysts cannot manually review more than a small fraction of recordings. Random sampling misses systematic problems. Keyword alerts produce too many false positives to act on. And when regulators ask for evidence that the institution has controls in place, "we checked a sample" is not a satisfying answer.
+
+What's missing is a system that treats every call as an audit event — one that checks each transcript against a versioned set of policies the moment the call ends, produces a risk score with a clear explanation of how it was calculated, surfaces only the calls that genuinely need human attention, and generates a paper trail that holds up under scrutiny. That system also needs to handle edge cases correctly: duplicate submissions shouldn't trigger double-audits, sensitive customer data shouldn't be stored in violation records, and a score calculated today should produce the same result if someone recalculates it six months from now. VoiceGuard AI is built to solve exactly this.
 
 ---
 
