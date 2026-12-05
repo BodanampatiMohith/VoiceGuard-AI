@@ -1,0 +1,109 @@
+# =============================================================================
+# VoiceGuard – .gitignore
+# =============================================================================
+
+# ----- Environment & Secrets -----
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+!.env.example
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.so
+.installed.cfg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ----- Databases -----
+*.db
+*.sqlite
+*.sqlite3
+voiceguard_local.db
+voiceguard_*.db
+
+# ----- Node / Frontend -----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+frontend/dist/
+frontend/build/
+frontend/.vite/
+.vite/
+
+# ----- IDEs -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ----- Docker -----
+# Keep docker-compose.yml committed
+# Exclude local override files
+docker-compose.override.yml
+
+# ----- Logs -----
+*.log
+logs/
+log/
+
+# ----- Alembic -----
+# Keep migrations folder but exclude auto-generated __pycache__
+backend/alembic/__pycache__/
+
+# ----- Celery -----
+celerybeat-schedule
+celerybeat.pid
+
+# ----- Misc -----
+*.bak
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
