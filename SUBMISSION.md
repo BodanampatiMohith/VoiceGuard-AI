@@ -11,7 +11,7 @@
 
 ## 1. Problem Statement
 
-Enterprises deploying autonomous voice agents face a compliance gap: agents may disclose credentials, make unauthorized financial commitments, or cause harm without human oversight. Manual review at 100K+ calls/day is infeasible. An automated, auditable, and policy-driven system is required to detect violations in real time and generate compliance evidence.
+When a company puts an AI voice agent on the phones, it stops being able to watch every conversation. That agent might accidentally read out a customer's password, promise a refund it has no authority to give, or say something that creates a legal liability — and nobody finds out until the damage is done. At 100,000 calls a day, there's no realistic way for a compliance team to listen through all of them manually. What's needed is a system that sits behind every call, checks it against the rules, flags the problems, and gives the team something they can actually defend in an audit.
 
 ---
 

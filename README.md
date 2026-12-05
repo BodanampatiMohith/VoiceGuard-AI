@@ -21,13 +21,13 @@
 
 ## Executive Summary
 
-VoiceGuard AI is a production-ready compliance and safety platform that continuously audits autonomous voice agent conversations against configurable policy rules. It ingests call transcripts, applies a deterministic multi-layer policy engine and a transparent risk scoring formula, and surfaces violations, risk scores, and compliance alerts to analysts in real time. Built for Yubi Engineering Campus Challenge Problem 4, the platform is designed to scale to 100,000+ calls per day with full auditability, reproducibility, and no black-box scoring.
+VoiceGuard AI watches every call your voice agents make so your compliance team doesn't have to. It takes a call transcript, runs it through a set of configurable policy rules, produces a risk score with a full breakdown of exactly why that score was given, and raises an alert when something needs human attention. Every decision is traceable — there's no black box, no "the model said so." Built for Yubi Engineering Campus Challenge Problem 4, it's designed to handle 100,000+ calls a day while keeping every result reproducible and auditable.
 
 ---
 
 ## Problem Statement
 
-Enterprises deploying autonomous voice agents (AI-driven call centre bots) face a critical compliance gap: agents may disclose sensitive credentials, make unauthorized financial commitments, provide misleading information, or cause harm — all without any human in the loop. Manual review at scale is impossible. Financial institutions like Yubi need an automated, auditable, and policy-driven system to detect these violations in real time, generate compliance evidence, and enable analyst review.
+AI voice agents are fast and scalable, but they're also unsupervised. Left unchecked, an agent might share a customer's account credentials, approve a loan it has no authority to grant, or give advice that creates a regulatory problem — and your compliance team won't know until after the fact. At any real-world volume, manually reviewing calls isn't an option. What financial institutions like Yubi actually need is a system that checks every conversation automatically, scores it against their policies, and gives analysts clear evidence they can act on and defend.
 
 ---
 
